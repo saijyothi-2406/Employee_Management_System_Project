@@ -1,0 +1,24 @@
+------------Employee Management System-----------
+(Using only Collection(List))
+
+1.Employee Details
+  -Employee Id 
+     -Format---> 6 characters 
+                -First 3 characters are alphabets
+                    -First 2 characters of name and last character of name
+                -Last 3 character are Digits(random 3 digit number)
+                Ex: Name -Raju --Id: RAU123
+  -Employee Name
+  -Employee age
+  -Employee emailId
+  -Employee mobileNumber
+  -Employee type("Developer","tester","HR")
+  -Employee Designation
+  -Employee Salary
+  -Employee Years of Experience
+  
+  2. Create a System that can manage the Employees
+    -Add an Employee ,Remove an Employee,
+    -Update Employee Details
+    Details that can be updated- Mobile NUmber,EmailId,Salary, Designation,Years of Experience)
+    -Display all Employee Details.
